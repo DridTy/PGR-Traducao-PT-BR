@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/DridTy/PGR-Traducao-PT-BR/releases/download/v1.0.8/PGR-PTBR-v1.0.6-STEAM-4.9.1.zip"><strong>⬇ BAIXAR A TRADUÇÃO — ZIP COMPLETO</strong></a>
+  <a href="https://github.com/DridTy/PGR-Traducao-PT-BR/releases/download/v1.0.8/PGR-PTBR-v1.0.8-STEAM-4.9.1.zip"><strong>⬇ BAIXAR A TRADUÇÃO — ZIP COMPLETO</strong></a>
   &nbsp;•&nbsp;
   <a href="https://github.com/DridTy/PGR-Traducao-PT-BR/releases/tag/v1.0.8">🆕 NOTAS DA v1.0.8</a>
   &nbsp;•&nbsp;
@@ -32,7 +32,7 @@ O **PGR Localizer** é um instalador desenvolvido por **DridTy**. Ele aplica a t
 
 ## 🆕 Release v1.0.8
 
-O download oficial está na **release v1.0.8**. O ZIP e o executável ainda aparecem como **v1.0.6**; são os nomes indicados na release.
+O pacote para Windows está disponível na **release v1.0.8**. Baixe o ZIP completo da tradução, não o arquivo **Source code** do GitHub.
 
 ### Da 1.0 Beta 4 à v1.0.6
 
@@ -72,13 +72,13 @@ O PGR Localizer passou de **83 para 97 cenas legendadas**, ampliou a tradução 
 
 1. Confira a compatibilidade: o pacote da **release v1.0.8** é uma prévia para o cliente global **Steam 4.9.1**, build **26260993**, no Windows.
 2. Conclua o download dos recursos internos do jogo e **feche o PGR**.
-3. Baixe o [ZIP completo da release v1.0.8](https://github.com/DridTy/PGR-Traducao-PT-BR/releases/download/v1.0.8/PGR-PTBR-v1.0.6-STEAM-4.9.1.zip) e extraia **todo o conteúdo** em uma pasta nova, fora da instalação do jogo. Não use os arquivos **Source code** do GitHub.
-4. Abra `PGR_PTBR_v1.0.6.exe`, selecione a pasta que contém `PGR.exe` e clique em **Aplicar tudo**.
+3. Baixe o [ZIP completo da release v1.0.8](https://github.com/DridTy/PGR-Traducao-PT-BR/releases/download/v1.0.8/PGR-PTBR-v1.0.8-STEAM-4.9.1.zip) e extraia **todo o conteúdo** em uma pasta nova, fora da instalação do jogo. Não use os arquivos **Source code** do GitHub.
+4. Abra o executável do **PGR Localizer** que veio no ZIP, selecione a pasta que contém `PGR.exe` e clique em **Aplicar tudo**.
 5. Abra o jogo pela **Steam**, mantendo o idioma do cliente em **inglês**.
 
 O pacote já inclui o modelo e suas dependências. O assistente do tradutor carrega o modelo quando o PGR abre e o descarrega quando o jogo fecha. A tradução pronta do mod tem prioridade; o modelo complementa textos em inglês nos pontos mapeados, sem enviar textos para serviços externos.
 
-**Integridade do ZIP:** [SHA256.txt](https://github.com/DridTy/PGR-Traducao-PT-BR/releases/download/v1.0.8/SHA256.txt) · `50620fd7629b8ece2d2d52e5a8a25a79b0a87533e3b0660453df9f40c7ee2bf0`
+**Integridade do ZIP:** [SHA256.txt](https://github.com/DridTy/PGR-Traducao-PT-BR/releases/download/v1.0.8/SHA256.txt) · `f5c950d015f4cf0d93a100a2b64e52cebb42d3e30f19508ffed234d923024554`
 
 ## 📋 Requisitos
 
@@ -130,7 +130,7 @@ Obrigado a todos que testam, enviam capturas e ajudam a melhorar a tradução.
 </p>
 
 <p align="center">
-  <a href="https://github.com/DridTy/PGR-Traducao-PT-BR/releases/download/v1.0.8/PGR-PTBR-v1.0.6-STEAM-4.9.1.zip">⬇ Baixar tradução</a>
+  <a href="https://github.com/DridTy/PGR-Traducao-PT-BR/releases/download/v1.0.8/PGR-PTBR-v1.0.8-STEAM-4.9.1.zip">⬇ Baixar tradução</a>
   &nbsp;•&nbsp;
   <a href="https://github.com/DridTy/PGR-Traducao-PT-BR/releases">📦 Histórico de versões</a>
   &nbsp;•&nbsp;
