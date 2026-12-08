@@ -132,3 +132,9 @@ Obrigado a todos que testam, enviam capturas e ajudam a melhorar a tradução.
   &nbsp;•&nbsp;
   <a href="https://github.com/DridTy/PGR-Traducao-PT-BR/issues">💬 Enviar uma correção</a>
 </p>
+
+---
+
+## ☕ Apoie o projeto
+
+O PGR Localizer é gratuito. Se a tradução te ajudou e você quiser apoiar a manutenção do projeto, pode contribuir pelo [Ko-fi do DridTy](https://ko-fi.com/dridty). O apoio é opcional e não muda o acesso à tradução.
