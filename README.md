@@ -11,13 +11,13 @@
 <p align="center">
   <img src="https://img.shields.io/badge/IDIOMA-PT--BR-e91b46?style=for-the-badge" alt="Idioma: português brasileiro">
   <img src="https://img.shields.io/badge/HIST%C3%93RIA-AT%C3%89_O_CAP%C3%8DTULO_44-008ed6?style=for-the-badge" alt="História: roteiros mapeados até o capítulo 44">
-  <img src="https://img.shields.io/badge/PROJETO-v1.0.6-292b35?style=for-the-badge" alt="Projeto em desenvolvimento, versão 1.0.6">
+  <img src="https://img.shields.io/badge/RELEASE-v1.0.8-292b35?style=for-the-badge" alt="Projeto em desenvolvimento, release v1.0.8">
 </p>
 
 <p align="center">
-  <a href="https://github.com/DridTy/PGR-Traducao-PT-BR/releases/download/v1.0.6/PGR-PTBR-v1.0.6-STEAM-4.9.1.zip"><strong>⬇ BAIXAR A TRADUÇÃO — ZIP COMPLETO</strong></a>
+  <a href="https://github.com/DridTy/PGR-Traducao-PT-BR/releases/download/v1.0.8/PGR-PTBR-v1.0.6-STEAM-4.9.1.zip"><strong>⬇ BAIXAR A TRADUÇÃO — ZIP COMPLETO</strong></a>
   &nbsp;•&nbsp;
-  <a href="https://github.com/DridTy/PGR-Traducao-PT-BR/releases/tag/v1.0.6">🆕 NOTAS DA v1.0.6</a>
+  <a href="https://github.com/DridTy/PGR-Traducao-PT-BR/releases/tag/v1.0.8">🆕 NOTAS DA v1.0.8</a>
   &nbsp;•&nbsp;
   <a href="https://github.com/DridTy/PGR-Traducao-PT-BR/releases">📦 TODAS AS VERSÕES</a>
   &nbsp;•&nbsp;
@@ -30,7 +30,11 @@
 
 O **PGR Localizer** é um instalador desenvolvido por **DridTy**. Ele aplica a tradução aos arquivos locais do cliente global da Steam. **As vozes e os vídeos permanecem originais.**
 
-## 🆕 Da 1.0 Beta 4 à v1.0.6
+## 🆕 Release v1.0.8
+
+O download oficial está na **release v1.0.8**. O ZIP e o executável ainda aparecem como **v1.0.6**; são os nomes indicados na release.
+
+### Da 1.0 Beta 4 à v1.0.6
 
 O PGR Localizer passou de **83 para 97 cenas legendadas**, ampliou a tradução de eventos e histórias extras e integrou um tradutor local que inicia junto com o jogo.
 
@@ -42,7 +46,7 @@ O PGR Localizer passou de **83 para 97 cenas legendadas**, ampliou a tradução 
 
 ## 📖 O que está traduzido?
 
-| Conteúdo | Cobertura da v1.0.6 |
+| Conteúdo | Cobertura da release v1.0.8 |
 | :--- | :--- |
 | Prólogo e história principal | Roteiros mapeados até o **capítulo 44**, incluindo a abertura revisada desse capítulo |
 | Histórias extras | Capítulos EX e ER, histórias ocultas, interlúdios e roteiros de fase mapeados, com ampliação em histórias de Pulao, Cerberus e Lamia |
@@ -66,15 +70,15 @@ O PGR Localizer passou de **83 para 97 cenas legendadas**, ampliou a tradução 
 
 ## 🚀 Como instalar
 
-1. Confira a compatibilidade: a **v1.0.6** é uma prévia para o cliente global **Steam 4.9.1**, build **26260993**, no Windows.
+1. Confira a compatibilidade: o pacote da **release v1.0.8** é uma prévia para o cliente global **Steam 4.9.1**, build **26260993**, no Windows.
 2. Conclua o download dos recursos internos do jogo e **feche o PGR**.
-3. Baixe o [ZIP completo da v1.0.6](https://github.com/DridTy/PGR-Traducao-PT-BR/releases/download/v1.0.6/PGR-PTBR-v1.0.6-STEAM-4.9.1.zip) e extraia **todo o conteúdo** em uma pasta nova, fora da instalação do jogo. Não use os arquivos **Source code** do GitHub.
+3. Baixe o [ZIP completo da release v1.0.8](https://github.com/DridTy/PGR-Traducao-PT-BR/releases/download/v1.0.8/PGR-PTBR-v1.0.6-STEAM-4.9.1.zip) e extraia **todo o conteúdo** em uma pasta nova, fora da instalação do jogo. Não use os arquivos **Source code** do GitHub.
 4. Abra `PGR_PTBR_v1.0.6.exe`, selecione a pasta que contém `PGR.exe` e clique em **Aplicar tudo**.
 5. Abra o jogo pela **Steam**, mantendo o idioma do cliente em **inglês**.
 
 O pacote já inclui o modelo e suas dependências. O assistente do tradutor carrega o modelo quando o PGR abre e o descarrega quando o jogo fecha. A tradução pronta do mod tem prioridade; o modelo complementa textos em inglês nos pontos mapeados, sem enviar textos para serviços externos.
 
-**Integridade do ZIP:** [SHA256.txt](https://github.com/DridTy/PGR-Traducao-PT-BR/releases/download/v1.0.6/SHA256.txt) · `50620fd7629b8ece2d2d52e5a8a25a79b0a87533e3b0660453df9f40c7ee2bf0`
+**Integridade do ZIP:** [SHA256.txt](https://github.com/DridTy/PGR-Traducao-PT-BR/releases/download/v1.0.8/SHA256.txt) · `50620fd7629b8ece2d2d52e5a8a25a79b0a87533e3b0660453df9f40c7ee2bf0`
 
 ## 📋 Requisitos
 
@@ -126,7 +130,7 @@ Obrigado a todos que testam, enviam capturas e ajudam a melhorar a tradução.
 </p>
 
 <p align="center">
-  <a href="https://github.com/DridTy/PGR-Traducao-PT-BR/releases/download/v1.0.6/PGR-PTBR-v1.0.6-STEAM-4.9.1.zip">⬇ Baixar tradução</a>
+  <a href="https://github.com/DridTy/PGR-Traducao-PT-BR/releases/download/v1.0.8/PGR-PTBR-v1.0.6-STEAM-4.9.1.zip">⬇ Baixar tradução</a>
   &nbsp;•&nbsp;
   <a href="https://github.com/DridTy/PGR-Traducao-PT-BR/releases">📦 Histórico de versões</a>
   &nbsp;•&nbsp;
