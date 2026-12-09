@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/emblema-pgr.png" alt="PGR Localizer — Tradução em português brasileiro" width="460">
+</p>
+
 # PGR Localizer 🇧🇷
 
 Tradução comunitária e gratuita de **Punishing: Gray Raven** para português brasileiro no **Windows (Steam Global)**.
