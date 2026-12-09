@@ -11,8 +11,14 @@
 <p align="center">
   <img src="https://img.shields.io/badge/IDIOMA-PT--BR-e91b46?style=for-the-badge" alt="Idioma: português brasileiro">
   <img src="https://img.shields.io/badge/HIST%C3%93RIA-AT%C3%89_O_CAP%C3%8DTULO_44-008ed6?style=for-the-badge" alt="História: roteiros mapeados até o capítulo 44">
-  <img src="https://img.shields.io/badge/RELEASE-v1.0.8-292b35?style=for-the-badge" alt="Projeto em desenvolvimento, release v1.0.8">
+  <img src="https://img.shields.io/badge/RELEASE-v1.0.8-292b35?style=for-the-badge" alt="Release v1.0.8 do PGR Localizer">
+  <img src="https://img.shields.io/badge/LOCALIZER-EM_PAUSA-6b7280?style=for-the-badge" alt="PGR Localizer em pausa">
 </p>
+
+> [!IMPORTANT]
+> **O desenvolvimento do PGR Localizer está em pausa.** Vou focar em outros projetos de localização. A v1.0.8 e as versões anteriores continuam disponíveis neste repositório.
+>
+> Para acompanhar a continuidade da tradução de **Punishing: Gray Raven**, siga o projeto mantido por [Fallcon947](https://github.com/Fallcon947/traducoes-jogos-pt-br-ia).
 
 <p align="center">
   <a href="https://github.com/DridTy/PGR-Traducao-PT-BR/releases/download/v1.0.8/PGR-PTBR-v1.0.8-STEAM-4.9.1.zip"><strong>⬇ BAIXAR A TRADUÇÃO — ZIP COMPLETO</strong></a>
@@ -56,7 +62,7 @@ O PGR Localizer passou de **83 para 97 cenas legendadas**, ampliou a tradução 
 | Lembranças e cutscenes | **97 cenas** com legendas PT-BR separadas, usando os vídeos e áudios originais |
 | Tradução automática em jogo | Modelo local incluído no pacote, ativado ao abrir o PGR. Complementa a tradução pronta em **504 pontos mapeados**. Campos de nomes de personagens, configurações e layout dos menus ficam fora da tradução automática. |
 
-> **Tradução em desenvolvimento, com revisão parcial.** As traduções automáticas são rascunhos, e alguns textos podem aparecer em inglês enquanto o modelo responde. Ainda há falas, menus e artes em inglês. Nas cenas em que o inglês faz parte da imagem, a legenda em português aparece junto à original.
+> **A v1.0.8 tem cobertura e revisão parciais.** As traduções automáticas são rascunhos, e alguns textos podem aparecer em inglês enquanto o modelo responde. Ainda há falas, menus e artes em inglês. Nas cenas em que o inglês faz parte da imagem, a legenda em português aparece junto à original.
 
 ## 🖥️ Conheça o instalador
 
@@ -86,7 +92,9 @@ O pacote já inclui o modelo e suas dependências. O assistente do tradutor carr
 - Cliente global do PGR pela Steam, na versão indicada no lançamento, com os recursos internos baixados.
 - Espaço livre para o pacote completo, os arquivos da tradução e o backup dos originais.
 
-## 🔄 Como atualizar a tradução
+## 🔄 Como atualizar o PGR Localizer
+
+Estas instruções se aplicam aos pacotes do PGR Localizer já publicados. Para acompanhar novas traduções durante a pausa, consulte o [projeto do Fallcon947](https://github.com/Fallcon947/traducoes-jogos-pt-br-ia).
 
 1. No launcher, clique em **Atualizações** e abra o lançamento no GitHub.
 2. Baixe e extraia o novo **ZIP completo** em outra pasta.
@@ -100,7 +108,7 @@ Com o PGR fechado, abra o instalador, selecione a pasta do jogo e clique em **Re
 
 ## 🛠️ E quando o jogo atualizar?
 
-Uma atualização do PGR pode substituir os arquivos traduzidos ou alterar a estrutura dos recursos. Se o instalador informar incompatibilidade, confira se o jogo terminou de baixar os recursos e consulte os [lançamentos do projeto](https://github.com/DridTy/PGR-Traducao-PT-BR/releases) para encontrar uma versão compatível.
+Uma atualização do PGR pode substituir os arquivos traduzidos ou alterar a estrutura dos recursos. Se o instalador informar incompatibilidade, confira se o jogo terminou de baixar os recursos e confira as versões do jogo atendidas nos [lançamentos do projeto](https://github.com/DridTy/PGR-Traducao-PT-BR/releases).
 
 ## 💬 Encontrou algum problema?
 
@@ -141,4 +149,4 @@ Obrigado a todos que testam, enviam capturas e ajudam a melhorar a tradução.
 
 ## ☕ Apoie o projeto
 
-O PGR Localizer é gratuito. Se a tradução te ajudou e você quiser apoiar a manutenção do projeto, pode contribuir pelo [Ko-fi do DridTy](https://ko-fi.com/dridty). O apoio é opcional e não muda o acesso à tradução.
+O PGR Localizer é gratuito. Se a tradução te ajudou e você quiser apoiar meu trabalho de localização, pode contribuir pelo [Ko-fi do DridTy](https://ko-fi.com/dridty). O apoio é opcional e não muda o acesso à tradução.
